@@ -33,7 +33,8 @@ therefore does not prove that a line did not run.
 `NULL`. The function returns `NULL` by design when `n <= 0`, and `main` passes
 `n = 0`.
 
-Line 32 is where the mistake becomes visible. The missing check belongs between
+No heap block exists for `nums`, so nobody owns one and there is nothing to
+free. Line 32 is where the mistake becomes visible. The missing check belongs between
 lines 30 and 32.
 
 ## 3. Causal chain

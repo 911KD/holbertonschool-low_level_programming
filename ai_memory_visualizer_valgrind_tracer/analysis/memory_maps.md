@@ -19,6 +19,21 @@ Addresses change between runs because of address randomization. The relations
 between addresses are what matter. Offsets described as "observed" belong to
 this build and are not guaranteed by C.
 
+## Lifetime and ownership at a glance
+
+| Object | Where | Lifetime ends | Who must free it |
+|---|---|---|---|
+| `marker`, `local_int`, `local_buf` | stack | when their function call returns | nobody (automatic) |
+| `a`, `b`, `alice`, `bob` (the pointers) | stack | when `main` returns | nobody (automatic) |
+| 20-byte array | heap | line 38, `free(a)` | `main`, once, through `a` or `b` |
+| Bob's `Person` and name | heap | lines 67 and 66 | `main` |
+| Alice's `Person` | heap | line 41, called from line 69 | `main`, through `person_free_partial` |
+| Alice's name | heap | never freed: leak | `main` should have, before line 69 |
+
+A pointer and the block it points to have separate lifetimes. `free` ends the
+block's lifetime and leaves the pointer variable dangling. A function return
+ends the lifetime of its local variables, but not of heap blocks.
+
 ## 1. stack_example.c
 
 All the program's own variables are on the stack. It never calls `malloc`

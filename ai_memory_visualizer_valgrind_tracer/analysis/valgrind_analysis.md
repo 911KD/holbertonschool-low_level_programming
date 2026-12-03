@@ -7,8 +7,10 @@
   analysis. The predictions were checked against the source, the Valgrind
   output and `memory_maps.md`.
 - The sources are unmodified unless a section says "variant".
-- Build flags: `-Wall -Wextra -pedantic -std=gnu89 -g -w`. Here `-w` hides
-  warnings because gcc 15 rejects `aliasing_example.c` under `-Werror`.
+- Build flags: `-Wall -Wextra -pedantic -std=gnu89 -g -w`. The Makefile's
+  `-Werror` was left out because gcc 15 turns the use-after-free warnings of
+  `aliasing_example.c` into errors. `-w` silences warnings and does not change
+  the generated code.
 
 ```
 valgrind --leak-check=full --show-leak-kinds=all --track-origins=yes ./program
