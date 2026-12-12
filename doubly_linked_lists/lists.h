@@ -36,4 +36,7 @@ void free_dlistint(dlistint_t *head);
 /* task 5 */
 dlistint_t *get_dnodeint_at_index(dlistint_t *head, unsigned int index);
 
+/* task 6 */
+int sum_dlistint(dlistint_t *head);
+
 #endif
