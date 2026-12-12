@@ -15,6 +15,7 @@ in a linked list in that cell (chaining).
 - `3-hash_table_set.c` : adds a key and its value to the hash table (or updates the value if the key is already there)
 - `4-hash_table_get.c` : finds the value of a key in the hash table
 - `5-hash_table_print.c` : prints all the keys and values of the hash table
+- `6-hash_table_delete.c` : frees the hash table and everything inside it
 
 ## How I compile
 
