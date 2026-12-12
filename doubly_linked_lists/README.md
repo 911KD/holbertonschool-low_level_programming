@@ -14,6 +14,7 @@ and the node before it (`prev`).
 - `4-free_dlistint.c` : frees all the nodes of the list
 - `5-get_dnodeint.c` : returns the node at a given position (starting from 0)
 - `6-sum_dlistint.c` : adds up all the numbers in the list
+- `7-insert_dnodeint.c` : adds a new node at a given position (starting from 0)
 
 ## How I compile
 
