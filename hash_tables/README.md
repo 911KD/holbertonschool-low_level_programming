@@ -16,6 +16,7 @@ in a linked list in that cell (chaining).
 - `4-hash_table_get.c` : finds the value of a key in the hash table
 - `5-hash_table_print.c` : prints all the keys and values of the hash table
 - `6-hash_table_delete.c` : frees the hash table and everything inside it
+- `100-sorted_hash_table.c` : a sorted hash table, it also keeps the keys in a sorted list (like PHP) so it can print them in order or in reverse
 
 ## How I compile
 
