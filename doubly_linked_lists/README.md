@@ -9,6 +9,7 @@ and the node before it (`prev`).
 - `lists.h` : the struct `dlistint_t` and the prototypes
 - `0-print_dlistint.c` : prints all the numbers in the list and returns how many nodes there are
 - `1-dlistint_len.c` : counts the nodes in the list and returns the number
+- `2-add_dnodeint.c` : adds a new node at the start of the list
 
 ## How I compile
 
