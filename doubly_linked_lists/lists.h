@@ -33,4 +33,7 @@ dlistint_t *add_dnodeint_end(dlistint_t **head, const int n);
 /* task 4 */
 void free_dlistint(dlistint_t *head);
 
+/* task 5 */
+dlistint_t *get_dnodeint_at_index(dlistint_t *head, unsigned int index);
+
 #endif

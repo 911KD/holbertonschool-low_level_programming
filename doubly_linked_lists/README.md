@@ -12,6 +12,7 @@ and the node before it (`prev`).
 - `2-add_dnodeint.c` : adds a new node at the start of the list
 - `3-add_dnodeint_end.c` : adds a new node at the end of the list
 - `4-free_dlistint.c` : frees all the nodes of the list
+- `5-get_dnodeint.c` : returns the node at a given position (starting from 0)
 
 ## How I compile
 
