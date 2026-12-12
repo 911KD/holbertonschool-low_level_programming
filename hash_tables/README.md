@@ -13,6 +13,7 @@ in a linked list in that cell (chaining).
 - `1-djb2.c` : the djb2 hash function, it turns a string into a big number
 - `2-key_index.c` : finds the cell of the array where a key goes
 - `3-hash_table_set.c` : adds a key and its value to the hash table (or updates the value if the key is already there)
+- `4-hash_table_get.c` : finds the value of a key in the hash table
 
 ## How I compile
 
