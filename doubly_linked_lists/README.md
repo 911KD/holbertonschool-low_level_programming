@@ -1,0 +1,16 @@
+# Doubly linked lists
+
+This is my Holberton project about doubly linked lists.
+In a doubly linked list every node knows the node after it (`next`)
+and the node before it (`prev`).
+
+## Files
+
+- `lists.h` : the struct `dlistint_t` and the prototypes
+- `0-print_dlistint.c` : prints all the numbers in the list and returns how many nodes there are
+
+## How I compile
+
+```
+gcc -Wall -pedantic -Werror -Wextra -std=gnu89 0-main.c 0-print_dlistint.c -o a
+```
