@@ -41,4 +41,8 @@ unsigned long int hash_djb2(const unsigned char *str);
 /* task 2 */
 unsigned long int key_index(const unsigned char *key, unsigned long int size);
 
+/* task 3 */
+hash_node_t *make_node(const char *key, const char *value);
+int hash_table_set(hash_table_t *ht, const char *key, const char *value);
+
 #endif

@@ -12,6 +12,7 @@ in a linked list in that cell (chaining).
 - `0-hash_table_create.c` : makes a new empty hash table
 - `1-djb2.c` : the djb2 hash function, it turns a string into a big number
 - `2-key_index.c` : finds the cell of the array where a key goes
+- `3-hash_table_set.c` : adds a key and its value to the hash table (or updates the value if the key is already there)
 
 ## How I compile
 
