@@ -10,6 +10,7 @@ and the node before it (`prev`).
 - `0-print_dlistint.c` : prints all the numbers in the list and returns how many nodes there are
 - `1-dlistint_len.c` : counts the nodes in the list and returns the number
 - `2-add_dnodeint.c` : adds a new node at the start of the list
+- `3-add_dnodeint_end.c` : adds a new node at the end of the list
 
 ## How I compile
 
