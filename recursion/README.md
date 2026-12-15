@@ -10,6 +10,7 @@ smaller part of the problem, and it stops at a base case.
 - `_putchar.c` : prints one character
 - `0-puts_recursion.c` : prints a string and a new line, using recursion
 - `1-print_rev_recursion.c` : prints a string backwards, using recursion
+- `2-strlen_recursion.c` : counts how many characters a string has, using recursion
 
 ## How I compile
 
