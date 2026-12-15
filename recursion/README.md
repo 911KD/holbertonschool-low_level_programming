@@ -9,6 +9,7 @@ smaller part of the problem, and it stops at a base case.
 - `main.h` : the prototypes
 - `_putchar.c` : prints one character
 - `0-puts_recursion.c` : prints a string and a new line, using recursion
+- `1-print_rev_recursion.c` : prints a string backwards, using recursion
 
 ## How I compile
 
