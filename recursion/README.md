@@ -11,6 +11,7 @@ smaller part of the problem, and it stops at a base case.
 - `0-puts_recursion.c` : prints a string and a new line, using recursion
 - `1-print_rev_recursion.c` : prints a string backwards, using recursion
 - `2-strlen_recursion.c` : counts how many characters a string has, using recursion
+- `3-factorial.c` : finds the factorial of a number, using recursion
 
 ## How I compile
 
