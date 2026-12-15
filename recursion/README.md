@@ -13,6 +13,7 @@ smaller part of the problem, and it stops at a base case.
 - `2-strlen_recursion.c` : counts how many characters a string has, using recursion
 - `3-factorial.c` : finds the factorial of a number, using recursion
 - `4-pow_recursion.c` : finds x to the power of y, using recursion
+- `5-sqrt_recursion.c` : finds the natural square root of a number, using recursion
 
 ## How I compile
 
