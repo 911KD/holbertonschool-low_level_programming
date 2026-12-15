@@ -15,4 +15,7 @@ int _strlen_recursion(char *s);
 /* task 3 */
 int factorial(int n);
 
+/* task 4 */
+int _pow_recursion(int x, int y);
+
 #endif
