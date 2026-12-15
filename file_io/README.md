@@ -10,6 +10,7 @@ through file descriptors, and I set file permissions when I create files.
 - `0-read_textfile.c` : reads a text file and prints it to the standard output
 - `1-create_file.c` : creates a file (rw-------) and writes a text in it
 - `2-append_text_to_file.c` : adds a text at the end of a file that already exists
+- `3-cp.c` : a program that copies the content of a file to another file (like cp)
 
 ## How I compile
 

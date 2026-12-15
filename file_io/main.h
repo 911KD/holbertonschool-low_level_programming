@@ -14,4 +14,8 @@ int create_file(const char *filename, char *text_content);
 /* task 2 */
 int append_text_to_file(const char *filename, char *text_content);
 
+/* task 3 */
+void close_file(int file);
+void copy_content(int file_from, int file_to, char *name_from, char *name_to);
+
 #endif
