@@ -22,4 +22,8 @@ int _pow_recursion(int x, int y);
 int find_sqrt(int n, int guess);
 int _sqrt_recursion(int n);
 
+/* task 6 */
+int check_divisor(int n, int divisor);
+int is_prime_number(int n);
+
 #endif
