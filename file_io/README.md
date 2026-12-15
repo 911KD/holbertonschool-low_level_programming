@@ -8,6 +8,7 @@ through file descriptors, and I set file permissions when I create files.
 
 - `main.h` : the prototypes
 - `0-read_textfile.c` : reads a text file and prints it to the standard output
+- `1-create_file.c` : creates a file (rw-------) and writes a text in it
 
 ## How I compile
 
