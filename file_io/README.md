@@ -1,0 +1,16 @@
+# File I/O
+
+This is my Holberton project about working with files in C.
+I use the system calls open, read, write and close to read and write files
+through file descriptors, and I set file permissions when I create files.
+
+## Files
+
+- `main.h` : the prototypes
+- `0-read_textfile.c` : reads a text file and prints it to the standard output
+
+## How I compile
+
+```
+gcc -Wall -pedantic -Werror -Wextra -std=gnu89 0-main.c 0-read_textfile.c -o a
+```
