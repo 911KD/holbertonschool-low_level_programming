@@ -1,0 +1,17 @@
+# Recursion
+
+This is my Holberton project about recursion.
+A recursive function is a function that calls itself, every call works on a
+smaller part of the problem, and it stops at a base case.
+
+## Files
+
+- `main.h` : the prototypes
+- `_putchar.c` : prints one character
+- `0-puts_recursion.c` : prints a string and a new line, using recursion
+
+## How I compile
+
+```
+gcc -Wall -pedantic -Werror -Wextra -std=gnu89 _putchar.c 0-main.c 0-puts_recursion.c -o 0-puts_recursion
+```
